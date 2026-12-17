@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scam Quiz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <header>
+    <h1>🛡️ Scam Checker</h1>
+    <p>Test how well you can spot a scam</p>
+    <nav>
+      <a href="/">Checker</a>
+      <a href="/scams">Common Scams</a>
+      <a href="/quiz" class="active">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card" id="quizBox">
+      <p id="progress"></p>
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <p id="feedback" class="hidden"></p>
+      <button id="nextBtn" class="hidden">Next</button>
+    </section>
+
+    <section class="card hidden" id="finalBox">
+      <h2>Quiz complete!</h2>
+      <p id="finalScore"></p>
+      <p id="finalMessage"></p>
+      <button id="restartBtn">Try Again</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Stay alert. Report cyber fraud at cybercrime.gov.in or call 1930.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='quiz.js') }}"></script>
+</body>
+</html>

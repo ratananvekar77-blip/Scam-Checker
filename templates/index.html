@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scam Checker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header>
+    <h1>🛡️ Scam Checker</h1>
+    <p>Paste a suspicious message or link to check if it's a scam</p>
+    <nav>
+      <a href="/" class="active">Checker</a>
+      <a href="/scams">Common Scams</a>
+      <a href="/quiz">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="checker">
+      <textarea id="userInput" rows="6"
+        placeholder="Paste the message or link here..."></textarea>
+
+      <button id="checkBtn">Check Now</button>
+    </section>
+
+    <section id="result" class="result hidden">
+      <h2 id="levelText"></h2>
+
+      <div class="score-bar">
+        <div id="scoreFill" class="score-fill"></div>
+      </div>
+      <p id="scoreText"></p>
+
+      <h3>Why?</h3>
+      <ul id="reasonList"></ul>
+
+      <h3>What should you do?</h3>
+      <ul id="adviceList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Stay alert. Report cyber fraud at cybercrime.gov.in or call 1930.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
