@@ -21,6 +21,10 @@ def analyze():
 def scams():
     return render_template("scams.html")
 
+@app.route("/apps")
+def malicious_apps():
+    return render_template("apps.html")
+
 @app.route("/quiz")
 def quiz():
     return render_template("quiz.html")
