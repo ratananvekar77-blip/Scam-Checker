@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malicious Applications</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <header>
+    <h1>🛡️ Scam Checker</h1>
+    <p>Fake apps can steal your money. Learn to spot and remove them.</p>
+    <nav>
+      <a href="/">Checker</a>
+      <a href="/scams">Common Scams</a>
+      <a href="/apps" class="active">Malicious Apps</a>
+      <a href="/quiz">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <p class="lead">
+      📱 Scammers often send an <b>app</b>, not just a message. Once installed, it can read your OTPs and empty your account.
+    </p>
+
+    <h2 class="section-title">What are they?</h2>
+    <div class="tiles">
+      <div class="tile">
+        <div class="icon">🦠</div>
+        <h3>Malware</h3>
+        <p>Harmful software that steals passwords, OTPs and money.</p>
+      </div>
+      <div class="tile">
+        <div class="icon">🕵️</div>
+        <h3>Spyware</h3>
+        <p>Secretly watches your chats, location, camera and mic.</p>
+      </div>
+      <div class="tile">
+        <div class="icon">📦</div>
+        <h3>Fake APK</h3>
+        <p>A harmful app file sent on WhatsApp, SMS or Telegram.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">Dangerous permissions</h2>
+    <div class="perm-grid">
+      <div class="perm"><div class="icon">♿</div><div><b>Accessibility</b><span>Reads your screen and taps for you</span></div></div>
+      <div class="perm"><div class="icon">💬</div><div><b>Read SMS</b><span>Steals your OTPs</span></div></div>
+      <div class="perm"><div class="icon">🔔</div><div><b>Notification access</b><span>Reads OTPs and chats</span></div></div>
+      <div class="perm"><div class="icon">🪟</div><div><b>Display over apps</b><span>Shows fake bank login screens</span></div></div>
+      <div class="perm"><div class="icon">🔒</div><div><b>Device admin</b><span>Makes the app hard to remove</span></div></div>
+      <div class="perm"><div class="icon">🎤</div><div><b>Camera and mic</b><span>Can watch and listen to you</span></div></div>
+      <div class="perm"><div class="icon">👥</div><div><b>Contacts</b><span>Used to spam or blackmail</span></div></div>
+      <div class="perm"><div class="icon">🖥️</div><div><b>Screen sharing</b><span>Scammer sees your bank app</span></div></div>
+    </div>
+
+    <h2 class="section-title">Fake apps to watch out for</h2>
+    <div class="examples">
+      <span class="pill">🏦 Bank reward / KYC.apk</span>
+      <span class="pill">🚗 Challan / RTO app</span>
+      <span class="pill">💡 Electricity bill app</span>
+      <span class="pill">🏛️ Govt scheme app</span>
+      <span class="pill">💍 Wedding invite.apk</span>
+      <span class="pill">💸 Instant loan apps</span>
+      <span class="pill">🎧 Customer care screen-share</span>
+    </div>
+
+    <h2 class="section-title">Installed one? Remove it</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div><b>Turn on Airplane mode</b><span>Stops it sending your data</span></div></div>
+      <div class="step"><div class="num">2</div><div><b>Settings → Apps → the app → Uninstall</b><span>Tap Force stop first</span></div></div>
+      <div class="step"><div class="num">3</div><div><b>Uninstall greyed out?</b><span>Switch it off in Accessibility and Device admin apps, then uninstall</span></div></div>
+      <div class="step"><div class="num">4</div><div><b>Still stuck? Use Safe Mode</b><span>Hold Power off, tap OK, uninstall, then restart</span></div></div>
+      <div class="step"><div class="num">5</div><div><b>Secure your accounts</b><span>Change passwords from another device and call your bank</span></div></div>
+    </div>
+
+    <details>
+      <summary>📱 Using an iPhone?</summary>
+      <p>iPhones cannot install APK files. Press and hold an unknown app and tap Remove App. Also check Settings → General → VPN &amp; Device Management for profiles you do not know.</p>
+    </details>
+
+    <div class="alert">
+      <div class="big">🚨</div>
+      <div>
+        <h2>Lost money? Act fast</h2>
+        <p>Call <b>1930</b> and report at <b>cybercrime.gov.in</b></p>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>Stay alert. Report cyber fraud at cybercrime.gov.in or call 1930.</p>
+  </footer>
+
+</body>
+</html>
